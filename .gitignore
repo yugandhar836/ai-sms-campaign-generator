@@ -1,0 +1,12 @@
+.env
+.env.local
+**/.env
+**/.env.local
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/target/
+.idea/
+.vscode/
+*.iml
+*.log
